@@ -31,16 +31,16 @@ Around the apps I also ship **Supabase** and **Firebase**, plus **React** admin 
 
 Live on [the Abrak portfolio](https://abrak-studio.netlify.app/#portfolio):
 
-| App | What it is |
-| --- | --- |
-| [MyTasks](https://abrak-studio.netlify.app/apps/mytasks/) | A focused task manager. [Google Play](https://play.google.com/store/apps/details?id=com.mydaytasks.app) · [Cafe Bazaar](https://cafebazaar.ir/app/ir.sadjadtalakoob.my_tasks) |
-| [TiggyLucky](https://abrak-studio.netlify.app/apps/tiggylucky/) | A one-tap runner with a tiger and a turtle |
-| [Torch of Knowledge](https://abrak-studio.netlify.app/apps/torch/) | Learn English, easily |
-| [Riddle Diary](https://abrak-studio.netlify.app/apps/riddle-diary/) | Write in ink. The diary answers back |
-| [Aura Daily](https://abrak-studio.netlify.app/apps/aura-daily/) | Prayer, positive energy, and mindful movement |
-| [Winterhollow](https://abrak-studio.netlify.app/apps/winterhollow/) | Ice puzzles. In development |
-| [Harmonia](https://abrak-studio.netlify.app/apps/harmonia/) | Learn guitar and other instruments. In development |
-| [WithUs](https://abrak-studio.netlify.app/apps/withus/) | A quiet space for couples to talk. In development |
+| | App | What it is |
+| --- | --- | --- |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/mytasks.png" width="48" height="48" alt="MyTasks"> | [MyTasks](https://abrak-studio.netlify.app/apps/mytasks/) | A focused task manager. [Google Play](https://play.google.com/store/apps/details?id=com.mydaytasks.app) · [Cafe Bazaar](https://cafebazaar.ir/app/ir.sadjadtalakoob.my_tasks) |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/tiggylucky.png" width="48" height="48" alt="TiggyLucky"> | [TiggyLucky](https://abrak-studio.netlify.app/apps/tiggylucky/) | A one-tap runner with a tiger and a turtle. [Google Play](https://play.google.com/store/apps/details?id=com.tiggylucky.app) · [Cafe Bazaar](https://cafebazaar.ir/app/com.tiggylucky.app) |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/torch.png" width="48" height="48" alt="Torch of Knowledge"> | [Torch of Knowledge](https://abrak-studio.netlify.app/apps/torch/) | Learn English, easily. [Google Play](https://play.google.com/store/apps/details?id=ir.torchofknowledge.app) · [Cafe Bazaar](https://cafebazaar.ir/app/com.example.torchofknowledge_smallsize) |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/riddle-diary.png" width="48" height="48" alt="Riddle Diary"> | [Riddle Diary](https://abrak-studio.netlify.app/apps/riddle-diary/) | Write in ink. The diary answers back. [Google Play](https://play.google.com/store/apps/details?id=com.riddles.diary.riddles_diary) |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/aura-daily.png" width="48" height="48" alt="Aura Daily"> | [Aura Daily](https://abrak-studio.netlify.app/apps/aura-daily/) | Prayer, positive energy, and mindful movement. [Google Play](https://play.google.com/store/apps/details?id=app.aura.daily) |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/winterhollow.png" width="48" height="48" alt="Winterhollow"> | [Winterhollow](https://abrak-studio.netlify.app/apps/winterhollow/) | Ice puzzles. In development |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/harmonia.png" width="48" height="48" alt="Harmonia"> | [Harmonia](https://abrak-studio.netlify.app/apps/harmonia/) | Learn guitar and other instruments. In development |
+| <img src="https://abrak-studio.netlify.app/assets/img/apps/couples-therapy.png" width="48" height="48" alt="WithUs"> | [WithUs](https://abrak-studio.netlify.app/apps/withus/) | A quiet space for couples to talk. In development |
 
 ## 📊 GitHub
 
