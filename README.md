@@ -44,6 +44,4 @@ Live on [the Abrak portfolio](https://abrak-studio.netlify.app/#portfolio):
 
 ## 📊 GitHub
 
-![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sadjadtalakoob74&theme=github_dark)
-<br>
-![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sadjadtalakoob74&theme=github_dark)
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sadjadtalakoob74&theme=github_dark) ![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sadjadtalakoob74&theme=github_dark)
