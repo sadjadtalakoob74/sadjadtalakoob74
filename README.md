@@ -1,37 +1,49 @@
-### Hi there 👋
-I'm Sajjad 👨‍💻<!---, a developer 👨🏻‍💻 from Tehran . I'm a developer who work in both mobile & backend tech stack.-->
+### Hi, I'm Sajjad 👋
 
-## 📫 How to reach me:
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-black?style=for-the-badge&logo=Linkedin)](https://www.linkedin.com/in/sadjad-talakoob-stala74/)
+I build mobile apps and small games at **[Abrak Studio](https://abrak-studio.netlify.app/)**.
+Abrak (ابرک) is Persian for "small cloud": useful things, made with care.
+
+Most of my work is **Flutter** — task managers, learning apps, and games.
+Around the apps I also ship **Supabase** and **Firebase**, plus **React** admin panels when a product needs one.
+
+## 📫 How to reach me
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-black?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/sadjad-talakoob-stala74/)
 [![Mail](https://img.shields.io/badge/-Say%20Hi!-black?style=for-the-badge&logo=gmail)](mailto:sadjadtalakoob74@gmail.com)
-[![WebSite](https://img.shields.io/badge/-Visit%20My%20Website!-black?style=for-the-badge&logo=googlechrome&logoColor=white)](http://sajjad-talakoob-resume.freehost.io/)
+[![Abrak Studio](https://img.shields.io/badge/-Abrak%20Studio-black?style=for-the-badge&logo=googlechrome&logoColor=white)](https://abrak-studio.netlify.app/)
 
-## 💻 Technology Stack:
-![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white) ![React](https://img.shields.io/badge/React-%230175C2.svg?style=for-the-badge&logo=React&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-B41FEA?style=for-the-badge&logo=Kotlin&logoColor=white)
+## 💻 Technology stack
 
-<!--- **sadjadtalakoob74/sadjadtalakoob74** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-Here are some ideas to get you started:-->
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sadjadtalakoob74&theme=merko&layout=compact)
+- **Mobile:** Flutter, GetX, Bloc, Kotlin, Android (Google Play and Cafe Bazaar)
+- **Games:** Flame
+- **Backend and admin:** Supabase, Firebase, React, Next.js, Remix, TypeScript
+
+## ☁️ Selected work
+
+Live on [the Abrak portfolio](https://abrak-studio.netlify.app/#portfolio):
+
+| App | What it is |
+| --- | --- |
+| [MyTasks](https://abrak-studio.netlify.app/apps/mytasks/) | A focused task manager. [Google Play](https://play.google.com/store/apps/details?id=com.mydaytasks.app) · [Cafe Bazaar](https://cafebazaar.ir/app/ir.sadjadtalakoob.my_tasks) |
+| [TiggyLucky](https://abrak-studio.netlify.app/apps/tiggylucky/) | A one-tap runner with a tiger and a turtle |
+| [Torch of Knowledge](https://abrak-studio.netlify.app/apps/torch/) | Learn English, easily |
+| [Riddle Diary](https://abrak-studio.netlify.app/apps/riddle-diary/) | Write in ink. The diary answers back |
+| [Aura Daily](https://abrak-studio.netlify.app/apps/aura-daily/) | Prayer, positive energy, and mindful movement |
+| [Winterhollow](https://abrak-studio.netlify.app/apps/winterhollow/) | Ice puzzles. In development |
+| [Harmonia](https://abrak-studio.netlify.app/apps/harmonia/) | Learn guitar and other instruments. In development |
+| [WithUs](https://abrak-studio.netlify.app/apps/withus/) | A quiet space for couples to talk. In development |
+
+## 📊 GitHub
+
+![GitHub stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sadjadtalakoob74&theme=github_dark)
 <br>
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=sadjadtalakoob74&show_icons=true&theme=merko)
-<br>
-[![Harlok's wakatime stats](https://github-readme-stats.vercel.app/api/wakatime?username=sadjadtalakoob74&theme=merko)](https://github.com/anuraghazra/github-readme-stats)
-
----
-[![](https://visitcount.itsvg.in/api?id=sadjadtalakoob&label=Profile%20Views&color=8&icon=0&pretty=true)](https://visitcount.itsvg.in)
-
-<!--**Here we go**
-
-- 👨🏻‍💻 I’m currently working on Flutter team
-- 🎯 I’m recently start Flutte Testing 
-- 🌱 In future i will add some Kotlin projects to my repos
-
-- 🤔 I’m looking for help with ...
-- 👯 I’m looking to collaborate on ...
-- 💬 Ask me about ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...-->
-
-
-
+![Top languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sadjadtalakoob74&theme=github_dark)
